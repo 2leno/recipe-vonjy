@@ -1,0 +1,16 @@
+import RecipeCard from '../RecipeCard/RecipeCard'
+import styles from './RecipeList.module.css'
+
+const RecipeList = ({ recipes }) => {
+    return (
+        <ul className={styles.list}>
+            {recipes.map((recipe) => (
+                <li key={recipe.id} className={styles.item}>  {}
+                    <RecipeCard recipe={recipe} />
+                </li>
+            ))}
+        </ul>
+    )
+}
+
+export default RecipeList;

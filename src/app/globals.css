@@ -1,0 +1,11 @@
+/* Copie exacte de ton index.css */
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: system-ui, -apple-system, sans-serif;
+}
